@@ -1,0 +1,1 @@
+{"description":"Ember Isle — a survival game: gather by day, build a campfire before dark, keep the wolves outside its ring.","license":"MIT","name":"ember-isle","private":true,"scripts":{"start":"node serve.ts"},"type":"module","version":"1.0.0"}
